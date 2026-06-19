@@ -65,16 +65,10 @@ Valid statuses:
 
 Instead of using a database, I used JSON files (issues.json and reporters.json) for storage as required in the assignment. This keeps the project simple and focused on API logic.
 
-I also used OOP inheritance:
-
-- Issue is the base class
-- CriticalIssue and LowPriorityIssue override the describe() method to show priority-based messages
-
 ---
+<img width="940" height="608" alt="image" src="https://github.com/user-attachments/assets/681e150a-a5d7-4bfc-ae39-35334f33246e" />
 
-## Features
+<img width="940" height="541" alt="image" src="https://github.com/user-attachments/assets/21364cdb-60aa-4392-ad30-3d4decaeadf6" />
 
-- Django REST-style API
-- OOP concepts (inheritance, abstraction, polymorphism)
-- JSON file storage
-- Postman-testable endpoints
+<img width="940" height="551" alt="image" src="https://github.com/user-attachments/assets/dd76f9ed-1664-4c0a-af78-5e1183cedff1" />
+
